@@ -1,0 +1,114 @@
+{
+  "skill_description": "XXD Panel 193｜Muted Watercolour on a Low Base: sums up a photo's subject as a small group of answering shapes and colour patches set low in the frame on a pale, low, horizontal base, so it rests on the paper rather than floating. Painted in thin watercolour with a little gouache, dry brush, broken strokes and dabs, with loose, bleeding or broken edges and white paper showing, and marks that look casually placed by hand. Low-purity warm beige, pale ochre, grey-pink and earth tones meet blue-grey, violet-grey and indigo-grey for shadow and base, with only a touch of blue-black; wide unpainted paper and a few thin, quiet words surround it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-193 or asks for muted graphic watercolour vignettes or travel-sketchbook watercolours from a photo.",
+  "short_description": "基座承托灰调水彩：把照片画成一组放在浅色低基座上的灰调水彩小形体，四周大片空白纸面",
+  "zh-CN": {
+    "name": "基座承托灰调水彩",
+    "tagline": "把照片画成一组放在浅色低基座上的灰调水彩小形体，四周留出大片纸面。",
+    "look": "主体被概括成一小组彼此呼应的小形体和小色块，集中在中下部，底下垫着一条低矮、横向展开的浅色基座，像被轻轻放在纸面上。用轻薄的水彩加少量水粉、干笔、破笔和点染，边缘松动、渗化、透白，笔触和深色小点像随手落下，带一点偶然。颜色是低纯度的暖米、浅赭、灰粉和土色，配蓝灰、紫灰、靛灰撑起阴影和基座，只用极少的蓝黑或深灰紫压住重心。四周是大量没上色的纸面，配几个纤细安静的小字。",
+    "traits": [
+      "基座承托",
+      "图形化水彩",
+      "暖灰配冷灰",
+      "随手笔触",
+      "大片留白"
+    ],
+    "good": [
+      "轮廓和结构清楚的建筑与小镇：一座教堂、一排老房子、一座桥",
+      "可以稳稳立在地面上的主体：一棵树、一个站着的人、一辆停着的车、一组石头",
+      "想放进旅行观察册或水彩小品集的照片"
+    ],
+    "poor": [
+      "鲜艳色彩本身就是重点的照片：彩色游乐场、花市、霓虹灯",
+      "需要写实细节的人像或产品照",
+      "想要满版晕染、浓重色彩或粗黑轮廓的需求"
+    ]
+  },
+  "en": {
+    "name": "Muted Watercolour on a Low Base",
+    "tagline": "Paints a photo as a few muted watercolour shapes resting on a pale low base, with bare paper around.",
+    "look": "The subject is summed up as a small group of shapes and colour patches that echo one another, gathered in the lower middle on a low, horizontal, pale base, as if set down gently on the paper. It is painted in thin watercolour with a little gouache, dry brush, broken strokes and dabs; edges are loose, bleeding or left white, and the strokes and small dark dots look casually placed, with a touch of chance. Colours are low-purity warm beige, pale ochre, grey-pink and earth tones, with blue-grey, violet-grey and indigo-grey holding the shadows and the base, and only a little blue-black or deep grey-violet to anchor it. Around it is a large area of unpainted paper with a few thin, quiet words.",
+    "traits": [
+      "Low base",
+      "Graphic watercolour",
+      "Warm and cool greys",
+      "Casual brush marks",
+      "Wide whitespace"
+    ],
+    "good": [
+      "Buildings and small towns with clear outlines and structure: a church, a row of old houses, a bridge",
+      "Subjects that can stand firmly on the ground: a tree, a standing person, a parked car, a group of stones",
+      "Photos for a travel sketchbook or a collection of small watercolours"
+    ],
+    "poor": [
+      "Photos where bright colour is the point: a colourful fairground, a flower market, neon lights",
+      "Portraits or product shots that need realistic detail",
+      "Requests for full-bleed washes, heavy colour or thick black outlines"
+    ]
+  },
+  "ja": {
+    "name": "低い台座の灰調水彩小品",
+    "tagline": "写真を淡い低い台座に載った灰調の水彩の小さな形にまとめ、周りに紙の余白を広く残します。",
+    "look": "主役は呼応し合う小さな形と色面のまとまりに要約され、画面の中ほどから下に集まり、その下に低く横に伸びる淡い台座が敷かれて、紙の上にそっと置かれたように見えます。薄い水彩に少量の不透明水彩、ドライブラシ、かすれ、点描を加え、縁はゆるみ、にじみ、白く抜けます。筆跡や暗い小さな点は手の赴くままに置いたようで、偶然の味があります。色は純度の低い温かなベージュ、淡い黄土、グレイッシュピンク、土の色で、影と台座を青灰、紫灰、藍灰が支え、重心を押さえる青黒や濃い灰紫はごく少しだけです。周りには塗らない紙をたっぷり残し、細く静かな文字を数語添えます。",
+    "traits": [
+      "低い台座",
+      "図形的な水彩",
+      "暖色と寒色のグレー",
+      "手の赴く筆致",
+      "広い余白"
+    ],
+    "good": [
+      "輪郭と構造がはっきりした建物や小さな町：教会、古い家並み、橋",
+      "地面にしっかり立てられる主役：一本の木、立っている人、停まった車、石の群れ",
+      "旅のスケッチ帳や水彩小品集に入れたい写真"
+    ],
+    "poor": [
+      "鮮やかな色そのものが見どころの写真：カラフルな遊園地、花市場、ネオン",
+      "写実的な細部が必要な人物写真や商品写真",
+      "全面のにじみ、濃い色、太い黒の輪郭線を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "낮은 받침 위 차분한 수채 소품",
+    "tagline": "사진을 옅은 낮은 받침 위에 놓인 차분한 수채 소형체로 그리고 둘레에 종이 여백을 넓게 남깁니다.",
+    "look": "주인공은 서로 호응하는 작은 형태와 색면의 무리로 정리되어 화면 중하단에 모이고, 그 아래 낮고 가로로 펼쳐진 옅은 받침이 깔려 종이 위에 살며시 놓인 것처럼 보입니다. 얇은 수채에 약간의 과슈, 드라이 브러시, 갈라진 붓질, 점찍기를 더하며, 가장자리는 느슨하게 번지거나 하얗게 비고, 붓자국과 작은 어두운 점은 손 가는 대로 찍은 듯한 우연이 있습니다. 색은 순도가 낮은 따뜻한 베이지, 연한 황토, 회분홍, 흙색이고, 그림자와 받침은 청회색, 자회색, 남회색이 받치며, 중심을 누르는 청흑색이나 짙은 회보라는 아주 조금만 씁니다. 둘레에는 칠하지 않은 종이를 넓게 남기고 가늘고 조용한 글자를 몇 개 둡니다.",
+    "traits": [
+      "낮은 받침",
+      "그래픽 수채",
+      "따뜻한 회색과 차가운 회색",
+      "손 가는 대로의 붓질",
+      "넓은 여백"
+    ],
+    "good": [
+      "윤곽과 구조가 분명한 건물과 작은 마을: 성당, 오래된 집들, 다리",
+      "땅 위에 단단히 세울 수 있는 주인공: 나무 한 그루, 서 있는 사람, 세워 둔 차, 돌무더기",
+      "여행 스케치북이나 수채 소품집에 넣고 싶은 사진"
+    ],
+    "poor": [
+      "선명한 색 자체가 핵심인 사진: 알록달록한 놀이공원, 꽃시장, 네온",
+      "사실적인 디테일이 필요한 인물 사진이나 상품 사진",
+      "화면 가득한 번짐, 진한 색, 굵은 검은 윤곽선을 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "ألوان مائية هادئة على قاعدة منخفضة",
+    "tagline": "يرسم الصورة مجموعة صغيرة من أشكال مائية هادئة فوق قاعدة فاتحة منخفضة، مع ورق خالٍ واسع حولها.",
+    "look": "يُلخَّص العنصر في مجموعة صغيرة من الأشكال والبقع اللونية التي يردد بعضها بعضاً، تتجمع في الجزء الأوسط السفلي فوق قاعدة أفقية منخفضة فاتحة، كأنها وُضعت برفق على الورق. تُرسم بألوان مائية رقيقة مع قليل من الغواش والفرشاة الجافة والضربات المتقطعة والتنقيط؛ الحواف رخوة أو سائلة أو تُترك بيضاء، وتبدو الضربات والنقاط الداكنة الصغيرة كأنها وُضعت عفو الخاطر، بشيء من المصادفة. الألوان قليلة النقاء: بيج دافئ ومغرة فاتحة ووردي رمادي وألوان ترابية، يسندها في الظلال والقاعدة رمادي مزرق ورمادي بنفسجي ورمادي نيلي، مع قليل جداً من الأسود المزرق أو البنفسجي الرمادي الداكن لتثبيت الثقل. حولها مساحة كبيرة من الورق غير الملوَّن، وكلمات قليلة رفيعة هادئة.",
+    "traits": [
+      "قاعدة منخفضة",
+      "ألوان مائية تصويرية",
+      "رماديات دافئة وباردة",
+      "ضربات عفوية",
+      "فراغ واسع"
+    ],
+    "good": [
+      "مبانٍ وبلدات صغيرة واضحة الحدود والبنية: كنيسة، صف من البيوت القديمة، جسر",
+      "عناصر يمكن أن تقف بثبات على الأرض: شجرة، شخص واقف، سيارة متوقفة، مجموعة حجارة",
+      "صور لدفتر رسومات سفر أو مجموعة لوحات مائية صغيرة"
+    ],
+    "poor": [
+      "صور جوهرها اللون الزاهي: مدينة ملاهٍ ملونة، سوق زهور، أضواء النيون",
+      "صور شخصية أو صور منتجات تحتاج إلى تفاصيل واقعية",
+      "طلب غسلات لونية تملأ الصفحة أو ألوان كثيفة أو حدود سوداء سميكة"
+    ]
+  }
+}
