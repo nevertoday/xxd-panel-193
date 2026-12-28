@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 193｜Muted Watercolour on a Low Base: sums up a photo's subject as a small group of answering shapes and colour patches set low in the frame on a pale, low, horizontal base, so it rests on the paper rather than floating. Painted in thin watercolour with a little gouache, dry brush, broken strokes and dabs, with loose, bleeding or broken edges and white paper showing, and marks that look casually placed by hand. Low-purity warm beige, pale ochre, grey-pink and earth tones meet blue-grey, violet-grey and indigo-grey for shadow and base, with only a touch of blue-black; wide unpainted paper and a few thin, quiet words surround it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-193 or asks for muted graphic watercolour vignettes or travel-sketchbook watercolours from a photo.",
-  "short_description": "基座承托灰调水彩：把照片画成一组放在浅色低基座上的灰调水彩小形体，四周大片空白纸面",
+  "short_description": "灰蓝横带小景·水彩干笔飞白·影展场刊：把照片画成一组放在浅色低基座上的灰调水彩小形体，四周大片空白纸面",
   "zh-CN": {
-    "name": "基座承托灰调水彩",
+    "name": "灰蓝横带小景·水彩干笔飞白·影展场刊",
+    "old_name": "基座承托灰调水彩",
+    "open": "淡灰的水色在粗纹纸上扫过去，沙沙几笔就把杂景收住了。底下靠一条浅彩带托着小景，上头空出大片纸面，排几行细字。",
+    "points": [
+      {
+        "title": "白花弯成引路的弧线",
+        "text": "石墙望海那张，原图左边大片虚暗的花丛，理成了一枝清透的白花。视线会先落在白花上，再顺着花枝的弧度滑向山脊上的落日。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "书名在右上角又写一遍",
+        "text": "电车托腮那张，手肘旁的白书脊上印着「どこかで、また」，右上角把这句放大又写了一遍。大字和白书一呼应，就把右边的留白拉进了画里。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "写留白水彩的提示词，可以给底部加一条浅彩带当底座。让它的边缘断开，再带点淡灰的水渍，主体就有了着落。就算换成拍拉面，你也能把桌面压成一条淡赭彩带，把碗底托住。",
+    "trick_prompt": "米白粗纹纸水彩小品，主体放在中下部，底部加浅色横带承托，上方留白排细字；低纯度暖灰配冷灰，边缘渗化带点斑。",
+    "when": "照片里带桌面、窗台或者栏杆的时候用：窗边的猫、桌上的茶杯。",
     "tagline": "把照片画成一组放在浅色低基座上的灰调水彩小形体，四周留出大片纸面。",
     "look": "主体被概括成一小组彼此呼应的小形体和小色块，集中在中下部，底下垫着一条低矮、横向展开的浅色基座，像被轻轻放在纸面上。用轻薄的水彩加少量水粉、干笔、破笔和点染，边缘松动、渗化、透白，笔触和深色小点像随手落下，带一点偶然。颜色是低纯度的暖米、浅赭、灰粉和土色，配蓝灰、紫灰、靛灰撑起阴影和基座，只用极少的蓝黑或深灰紫压住重心。四周是大量没上色的纸面，配几个纤细安静的小字。",
     "traits": [
