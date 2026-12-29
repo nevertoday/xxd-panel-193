@@ -1,5 +1,5 @@
 {
-  "skill_description": "XXD Panel 193｜Muted Watercolour on a Low Base: sums up a photo's subject as a small group of answering shapes and colour patches set low in the frame on a pale, low, horizontal base, so it rests on the paper rather than floating. Painted in thin watercolour with a little gouache, dry brush, broken strokes and dabs, with loose, bleeding or broken edges and white paper showing, and marks that look casually placed by hand. Low-purity warm beige, pale ochre, grey-pink and earth tones meet blue-grey, violet-grey and indigo-grey for shadow and base, with only a touch of blue-black; wide unpainted paper and a few thin, quiet words surround it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-193 or asks for muted graphic watercolour vignettes or travel-sketchbook watercolours from a photo.",
+  "skill_description": "XXD Panel 193｜Grey-Blue Band · Dry-Brush Watercolour · Film Festival Booklet: sums up a photo's subject as a small group of answering shapes and colour patches set low in the frame on a pale, low, horizontal base, so it rests on the paper rather than floating. Painted in thin watercolour with a little gouache, dry brush, broken strokes and dabs, with loose, bleeding or broken edges and white paper showing, and marks that look casually placed by hand. Low-purity warm beige, pale ochre, grey-pink and earth tones meet blue-grey, violet-grey and indigo-grey for shadow and base, with only a touch of blue-black; wide unpainted paper and a few thin, quiet words surround it. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-193 or asks for muted graphic watercolour vignettes or travel-sketchbook watercolours from a photo. Formerly Muted Watercolour on a Low Base.",
   "short_description": "灰蓝横带小景·水彩干笔飞白·影展场刊：把照片画成一组放在浅色低基座上的灰调水彩小形体，四周大片空白纸面",
   "zh-CN": {
     "name": "灰蓝横带小景·水彩干笔飞白·影展场刊",
@@ -41,7 +41,24 @@
     ]
   },
   "en": {
-    "name": "Muted Watercolour on a Low Base",
+    "name": "Grey-Blue Band · Dry-Brush Watercolour · Film Festival Booklet",
+    "old_name": "Muted Watercolour on a Low Base",
+    "open": "A wash of pale grey skims across rough paper. A few dry, rasping strokes quieten the busy scene. A pale band at the bottom gives the little view a base; above it, a broad stretch of paper stays open for a few fine lines of type.",
+    "points": [
+      {
+        "title": "White blossoms lead the eye",
+        "text": "In the image of the stone wall by the sea, the broad blur of dark flowers on the left is distilled into an airy branch of white blossoms. Your eye lands there first, then follows the curve of the branch towards the sunset on the ridge.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "The book title returns at top right",
+        "text": "In the train window image, the white book spine beside the person's elbow reads “どこかで、また” (somewhere, again). At the top right, the same phrase appears again in larger lettering. The big lettering echoes the white book and draws the open space on the right into the picture.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "When you write a prompt for a watercolour with open space, try adding a pale band along the bottom as a base. Break up its edge and give it a few pale grey water marks, and the subject feels grounded. Even if the photo shows a bowl of ramen, you can turn the tabletop into a band of pale ochre and let it hold up the bowl.",
+    "trick_prompt": "A small watercolour scene on warm ivory paper with a rough texture, subject in the lower middle, a pale horizontal band along the bottom as a base, open space above for fine lettering; muted warm and cool greys, softly bleeding edges with a few mottled marks.",
+    "when": "Use this when a photo includes a tabletop, windowsill or railing: a cat by the window, a teacup on a table.",
     "tagline": "Paints a photo as a few muted watercolour shapes resting on a pale low base, with bare paper around.",
     "look": "The subject is summed up as a small group of shapes and colour patches that echo one another, gathered in the lower middle on a low, horizontal, pale base, as if set down gently on the paper. It is painted in thin watercolour with a little gouache, dry brush, broken strokes and dabs; edges are loose, bleeding or left white, and the strokes and small dark dots look casually placed, with a touch of chance. Colours are low-purity warm beige, pale ochre, grey-pink and earth tones, with blue-grey, violet-grey and indigo-grey holding the shadows and the base, and only a little blue-black or deep grey-violet to anchor it. Around it is a large area of unpainted paper with a few thin, quiet words.",
     "traits": [
@@ -63,14 +80,31 @@
     ]
   },
   "ja": {
-    "name": "低い台座の灰調水彩小品",
-    "tagline": "写真を淡い低い台座に載った灰調の水彩の小さな形にまとめ、周りに紙の余白を広く残します。",
+    "name": "灰青の横帯風景・水彩のかすれ塗り・映画祭冊子",
+    "old_name": "低い台座の灰調水彩小品",
+    "open": "淡い灰色の水彩が粗い紙目の上を走り、さっと数筆で雑多なものをまとめます。下には淡い色の帯を置いて小景を支え、上には広く紙面を空けて細い文字を数行並べます。",
+    "points": [
+      {
+        "title": "白い花の弧が視線を導く",
+        "text": "石垣から海を望む絵では、左側に広がる暗くぼけた花の茂みを、透けるような白い花の枝に整えています。視線はいったん白い花で止まり、枝の弧をたどって山並みの上に沈む夕日へ向かいます。",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "右上にもう一度書かれた本の題名",
+        "text": "電車で頬杖をつく絵では、ひじのそばにある白い本の背に「どこかで、また」と印刷され、右上には同じ言葉がもう一度、大きく書かれています。大きな文字と白い本が呼応して、右側の余白まで絵の中に引き込みます。",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "余白を活かした水彩のプロンプトでは、下のほうに淡い色の帯を加えると土台になります。縁をところどころ途切れさせ、薄い灰色の水染みを添えると、主役が落ち着きます。ラーメンの写真に変えても、テーブル面を淡い黄土色の帯にまとめ、器の底を支えられます。",
+    "trick_prompt": "生成り色の粗い紙に描く水彩の小品。主役は中央より下に置き、下部に淡色の横帯を加えて支える。上部には余白を残し、細い文字を並べる。彩度を抑えた暖色寄りの灰色と寒色寄りの灰色。縁はにじませ、少し斑をつける。",
+    "when": "写真にテーブル、窓辺、または手すりが写っているときに使います。窓辺の猫や、テーブルの上のティーカップなどです。",
+    "tagline": "写真を、淡い色の低い台座に載った、灰色を基調とする小さな水彩画に描き起こし、周りに紙の余白を広く残します。",
     "look": "主役は呼応し合う小さな形と色面のまとまりに要約され、画面の中ほどから下に集まり、その下に低く横に伸びる淡い台座が敷かれて、紙の上にそっと置かれたように見えます。薄い水彩に少量の不透明水彩、ドライブラシ、かすれ、点描を加え、縁はゆるみ、にじみ、白く抜けます。筆跡や暗い小さな点は手の赴くままに置いたようで、偶然の味があります。色は純度の低い温かなベージュ、淡い黄土、グレイッシュピンク、土の色で、影と台座を青灰、紫灰、藍灰が支え、重心を押さえる青黒や濃い灰紫はごく少しだけです。周りには塗らない紙をたっぷり残し、細く静かな文字を数語添えます。",
     "traits": [
-      "低い台座",
-      "図形的な水彩",
-      "暖色と寒色のグレー",
-      "手の赴く筆致",
+      "低い台座に支えられた形",
+      "グラフィカルな水彩",
+      "暖色寄りと寒色寄りの灰色",
+      "自由な筆致",
       "広い余白"
     ],
     "good": [
@@ -85,14 +119,31 @@
     ]
   },
   "ko": {
-    "name": "낮은 받침 위 차분한 수채 소품",
-    "tagline": "사진을 옅은 낮은 받침 위에 놓인 차분한 수채 소형체로 그리고 둘레에 종이 여백을 넓게 남깁니다.",
+    "name": "회청색 가로띠 풍경 · 수채 드라이 브러시 · 영화제 프로그램",
+    "old_name": "낮은 받침 위 차분한 수채 소품",
+    "open": "거친 종이 위로 옅은 회색 물감이 사르르 지나가요. 몇 번 쓱쓱 그어 어수선한 풍경을 정리하고, 아래에는 옅은 색 띠 하나로 작은 풍경을 받쳐요. 위쪽은 넓게 비워 가느다란 글씨를 몇 줄 놓아요.",
+    "points": [
+      {
+        "title": "흰 꽃이 안내하는 곡선",
+        "text": "바다를 바라보는 돌담 그림을 볼까요. 원본 사진에서는 왼쪽에 어둡고 흐릿한 꽃무더기가 크게 있었어요. 그 자리를 맑은 흰 꽃 한 가지로 정리했어요. 시선이 먼저 흰 꽃에 닿고, 꽃가지의 곡선을 따라 산등성이 위로 지는 해까지 미끄러져 가요.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "오른쪽 위에 책 제목을 한 번 더",
+        "text": "전철에서 턱을 괸 그림은 팔꿈치 옆 흰 책등에 'どこかで、また'(어딘가에서, 또)라고 적혀 있어요. 오른쪽 위에는 같은 말을 크게 한 번 더 썼어요. 큼직한 글씨가 흰 책과 호응하면서 오른쪽 여백까지 그림 안으로 끌어와요.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "여백이 있는 수채화 프롬프트에는 아래쪽에 옅은 색 띠를 받침처럼 더해 보세요. 가장자리를 끊고 옅은 회색 물자국을 조금 얹으면 주인공이 자리를 잡아요. 라멘 사진으로 바꿔도 탁자를 옅은 황토색 띠로 눌러 그릇 밑을 받쳐 줄 수 있어요.",
+    "trick_prompt": "아이보리색 거친 종이에 그린 작은 수채화 그림, 주요 소재는 가운데 아래쪽에 배치, 아래쪽에 옅은 색 가로띠를 더해 받쳐 주기, 위쪽은 비워 가느다란 글씨 배치; 채도 낮은 따뜻한 회색과 차가운 회색, 가장자리는 번지고 얼룩을 조금 더하기",
+    "when": "사진에 탁자나 창턱, 난간이 있을 때 써 보세요. 창가의 고양이나 탁자 위의 찻잔 같은 장면이에요.",
+    "tagline": "사진을 옅은 색의 낮은 받침 위에 놓인 차분한 회색조 수채화 형태 몇 개로 그리고, 둘레에는 종이 여백을 넓게 남겨요.",
     "look": "주인공은 서로 호응하는 작은 형태와 색면의 무리로 정리되어 화면 중하단에 모이고, 그 아래 낮고 가로로 펼쳐진 옅은 받침이 깔려 종이 위에 살며시 놓인 것처럼 보입니다. 얇은 수채에 약간의 과슈, 드라이 브러시, 갈라진 붓질, 점찍기를 더하며, 가장자리는 느슨하게 번지거나 하얗게 비고, 붓자국과 작은 어두운 점은 손 가는 대로 찍은 듯한 우연이 있습니다. 색은 순도가 낮은 따뜻한 베이지, 연한 황토, 회분홍, 흙색이고, 그림자와 받침은 청회색, 자회색, 남회색이 받치며, 중심을 누르는 청흑색이나 짙은 회보라는 아주 조금만 씁니다. 둘레에는 칠하지 않은 종이를 넓게 남기고 가늘고 조용한 글자를 몇 개 둡니다.",
     "traits": [
       "낮은 받침",
-      "그래픽 수채",
+      "그래픽 수채화",
       "따뜻한 회색과 차가운 회색",
-      "손 가는 대로의 붓질",
+      "자유로운 붓질",
       "넓은 여백"
     ],
     "good": [
@@ -107,15 +158,32 @@
     ]
   },
   "ar": {
-    "name": "ألوان مائية هادئة على قاعدة منخفضة",
-    "tagline": "يرسم الصورة مجموعة صغيرة من أشكال مائية هادئة فوق قاعدة فاتحة منخفضة، مع ورق خالٍ واسع حولها.",
+    "name": "شريط رمادي مزرق · ألوان مائية بفرشاة جافة · كتيّب مهرجان سينمائي",
+    "old_name": "ألوان مائية هادئة على قاعدة منخفضة",
+    "open": "تمرّ ألوان مائية رمادية فاتحة فوق ورق خشن، وتكفي بضع ضربات خفيفة لاحتواء تفاصيل المشهد. في الأسفل شريط لوني فاتح يسند المشهد الصغير، وفوقه مساحة واسعة من الورق تتسع لأسطر رفيعة.",
+    "points": [
+      {
+        "title": "زهرة بيضاء ترسم قوساً يرشد العين",
+        "text": "في مشهد الجدار الحجري والبحر، تحوّلت كتلة الأزهار الداكنة الضبابية الكبيرة على اليسار في الصورة الأصلية إلى غصن تتفتح عليه أزهار بيضاء شفافة. تقع العين أولاً على الأزهار البيضاء، ثم تتبع انحناءة الغصن إلى الشمس الغاربة فوق خط الجبل.",
+        "sample": "sample-09.png"
+      },
+      {
+        "title": "العنوان يُكتب ثانية في الزاوية العليا اليمنى",
+        "text": "في مشهد الشخص الجالس في عربة القطار مسنداً ذقنه إلى يده، كُتبت على كعب الكتاب الأبيض قرب المرفق عبارة «どこかで、また» (في مكان ما، مجدداً)، ثم كُبّرت العبارة نفسها وأُعيدت في الزاوية العليا اليمنى. يتناغم العنوان الكبير مع كعب الكتاب الأبيض، فتغدو المساحة الفارغة على اليمين جزءاً من الصورة.",
+        "sample": "sample-07.png"
+      }
+    ],
+    "trick": "عند كتابة موجّه لأسلوب الألوان المائية مع مساحات بيضاء، يمكن إضافة شريط لوني فاتح أسفل الصورة كقاعدة. اجعل حافته متقطعة، وأضف إليها آثار ماء رمادية باهتة، فيستقر العنصر فوقها. حتى إذا استبدلت المشهد بصورة وعاء نودلز، يمكنك ضغط سطح الطاولة في شريط بلون ترابي فاتح يسند قاع الوعاء.",
+    "trick_prompt": "لوحة صغيرة بالألوان المائية على ورق عاجي خشن، العنصر الرئيسي في الجزء الأوسط السفلي، شريط أفقي فاتح في الأسفل يسنده، مساحة بيضاء في الأعلى لأسطر رفيعة؛ درجات دافئة منخفضة التشبع من الرمادي مع رمادي بارد، حواف متسربة وبقع خفيفة.",
+    "when": "يصلح هذا الأسلوب للصور التي يظهر فيها سطح طاولة أو حافة نافذة أو درابزين: قطة قرب النافذة، أو كوب شاي على الطاولة.",
+    "tagline": "يحوّل الصورة إلى مجموعة من أشكال صغيرة مرسومة بالألوان المائية بدرجات رمادية، تستقرّ على قاعدة فاتحة منخفضة، وتحيط بها مساحة واسعة من الورق.",
     "look": "يُلخَّص العنصر في مجموعة صغيرة من الأشكال والبقع اللونية التي يردد بعضها بعضاً، تتجمع في الجزء الأوسط السفلي فوق قاعدة أفقية منخفضة فاتحة، كأنها وُضعت برفق على الورق. تُرسم بألوان مائية رقيقة مع قليل من الغواش والفرشاة الجافة والضربات المتقطعة والتنقيط؛ الحواف رخوة أو سائلة أو تُترك بيضاء، وتبدو الضربات والنقاط الداكنة الصغيرة كأنها وُضعت عفو الخاطر، بشيء من المصادفة. الألوان قليلة النقاء: بيج دافئ ومغرة فاتحة ووردي رمادي وألوان ترابية، يسندها في الظلال والقاعدة رمادي مزرق ورمادي بنفسجي ورمادي نيلي، مع قليل جداً من الأسود المزرق أو البنفسجي الرمادي الداكن لتثبيت الثقل. حولها مساحة كبيرة من الورق غير الملوَّن، وكلمات قليلة رفيعة هادئة.",
     "traits": [
-      "قاعدة منخفضة",
-      "ألوان مائية تصويرية",
-      "رماديات دافئة وباردة",
-      "ضربات عفوية",
-      "فراغ واسع"
+      "قاعدة تسند الأشكال",
+      "ألوان مائية بطابع غرافيكي",
+      "رمادي دافئ مع رمادي بارد",
+      "ضربات فرشاة عفوية",
+      "مساحة واسعة من الورق"
     ],
     "good": [
       "مبانٍ وبلدات صغيرة واضحة الحدود والبنية: كنيسة، صف من البيوت القديمة، جسر",

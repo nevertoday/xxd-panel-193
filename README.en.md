@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 193｜Muted Watercolour on a Low Base
+# XXD Panel 193｜Grey-Blue Band · Dry-Brush Watercolour · Film Festival Booklet
 
 **Paints a photo as a few muted watercolour shapes resting on a pale low base, with bare paper around.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A wash of pale grey skims across rough paper. A few dry, rasping strokes quieten the busy scene. A pale band at the bottom gives the little view a base; above it, a broad stretch of paper stays open for a few fine lines of type.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-09.png" alt="White blossoms lead the eye"><br><strong>White blossoms lead the eye</strong><br>In the image of the stone wall by the sea, the broad blur of dark flowers on the left is distilled into an airy branch of white blossoms. Your eye lands there first, then follows the curve of the branch towards the sunset on the ridge.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="The book title returns at top right"><br><strong>The book title returns at top right</strong><br>In the train window image, the white book spine beside the person's elbow reads “どこかで、また” (somewhere, again). At the top right, the same phrase appears again in larger lettering. The big lettering echoes the white book and draws the open space on the right into the picture.</td>
+  </tr>
+</table>
+
+**Steal this trick:** When you write a prompt for a watercolour with open space, try adding a pale band along the bottom as a base. Break up its edge and give it a few pale grey water marks, and the subject feels grounded. Even if the photo shows a bowl of ramen, you can turn the tabletop into a band of pale ochre and let it hold up the bowl.
+
+Copy this line:
+
+> A small watercolour scene on warm ivory paper with a rough texture, subject in the lower middle, a pale horizontal band along the bottom as a base, open space above for fine lettering; muted warm and cool greys, softly bleeding edges with a few mottled marks.
+
+**When to use it:** Use this when a photo includes a tabletop, windowsill or railing: a cat by the window, a teacup on a table.
+
+**Formerly:** Muted Watercolour on a Low Base<br>**Keywords:** Low base · Graphic watercolour · Warm and cool greys · Casual brush marks · Wide whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 193 prompt.
 
-- **What it looks like:** The subject is summed up as a small group of shapes and colour patches that echo one another, gathered in the lower middle on a low, horizontal, pale base, as if set down gently on the paper. It is painted in thin watercolour with a little gouache, dry brush, broken strokes and dabs; edges are loose, bleeding or left white, and the strokes and small dark dots look casually placed, with a touch of chance. Colours are low-purity warm beige, pale ochre, grey-pink and earth tones, with blue-grey, violet-grey and indigo-grey holding the shadows and the base, and only a little blue-black or deep grey-violet to anchor it. Around it is a large area of unpainted paper with a few thin, quiet words.
-- **Keywords:** Low base · Graphic watercolour · Warm and cool greys · Casual brush marks · Wide whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
